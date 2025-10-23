@@ -1,0 +1,4 @@
+C:/Users/Edu/Documents/OBP/a6-7-Eduard-Alaci/cmake-build-debug/CMakeFiles/a6_7_Eduard_Alaci.dir
+C:/Users/Edu/Documents/OBP/a6-7-Eduard-Alaci/cmake-build-debug/CMakeFiles/Tests.dir
+C:/Users/Edu/Documents/OBP/a6-7-Eduard-Alaci/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Edu/Documents/OBP/a6-7-Eduard-Alaci/cmake-build-debug/CMakeFiles/rebuild_cache.dir
